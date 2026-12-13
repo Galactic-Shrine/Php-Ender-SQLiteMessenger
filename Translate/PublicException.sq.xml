@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Një mesazh nuk mund të rezervohet për proçesim.</text>
+  <text key="ender.messenger.storage_config_invalid">Konfigurimi i rreshtit të mesazhit është i pavlefshëm.</text>
+  <text key="ender.messenger.storage_incompatible">Përkujtesa e mesazhit nuk mund të përdorë magazinën e zgjedhur.</text>
+</translations>

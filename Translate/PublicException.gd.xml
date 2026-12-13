@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Tha e a message a tha iad fìor.</text>
+  <text key="ender.messenger.storage_incompatible">The messenger queue can&#x27;t use the selected storage.</text>
+</translations>

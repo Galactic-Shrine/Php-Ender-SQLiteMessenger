@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Ang isang mensahe ay hindi maaaring ireserba para sa pagpoproseso.</text>
+  <text key="ender.messenger.storage_config_invalid">Walang bisa ang mensahe hinggil sa pagkakaayos ng mensahe.</text>
+  <text key="ender.messenger.storage_incompatible">Hindi maaaring gamitin ng message queue ang napiling imbakan.</text>
+</translations>

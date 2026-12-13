@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="km" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.messenger.claim_failed" xml:space="preserve"><source>A message could not be reserved for processing.</source><target>ការបញ្ជូនមិនអាចត្រូវបានរក្សាទុកសម្រាប់ការបញ្ជូន។</target></trans-unit>
+      <trans-unit id="ender.messenger.storage_config_invalid" xml:space="preserve"><source>The message queue configuration is invalid.</source><target>ការបណ្តុះបណ្តាលការបណ្តុះបណ្តាលការបណ្តុះបណ្តាលការបណ្តុះបណ្តាលការបណ្តុះបណ្តាលការបណ្តុះបណ្តាលការបណ្តុះបណ្តាលការបណ្តុះបណ្តាល។</target></trans-unit>
+      <trans-unit id="ender.messenger.storage_incompatible" xml:space="preserve"><source>The message queue cannot use the selected storage.</source><target>ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ</target></trans-unit>
+    </body>
+  </file>
+</xliff>

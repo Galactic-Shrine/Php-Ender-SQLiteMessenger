@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Pesan yang tidak dapat disimpan untuk diproses.</text>
+  <text key="ender.messenger.storage_config_invalid">Konfigurasi antrian pesan tidak sah.</text>
+  <text key="ender.messenger.storage_incompatible">Baris gilir pesan tidak dapat menggunakan penyimpanan yang dipilih.</text>
+</translations>

@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "En meddelelse kunne ikke reserveres til behandling."
+ender.messenger.storage_config_invalid: "Konfigurationen af brevkøen er ugyldig."
+ender.messenger.storage_incompatible: "Brevkøen kan ikke bruge den valgte opbevaring."

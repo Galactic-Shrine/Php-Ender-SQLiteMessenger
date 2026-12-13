@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Ezin izan da mezu bat gorde prozesatzeko.",
+  "ender.messenger.storage_config_invalid": "Mezuaren ilararen konfigurazioa ez da baliozkoa.",
+  "ender.messenger.storage_incompatible": "Mezu-ilarak ezin du hautatutako biltegia erabili."
+}

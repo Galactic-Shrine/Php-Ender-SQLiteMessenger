@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Poruka se ne može rezervirati za obradu."
+ender.messenger.storage_config_invalid: "Konfiguracija poruke je nevažeća."
+ender.messenger.storage_incompatible: "Obrazac poruke ne može koristiti odabrano skladištenje."

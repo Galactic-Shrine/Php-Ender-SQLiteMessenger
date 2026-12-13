@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Sporočila ni bilo mogoče rezervirati za obdelavo.</text>
+  <text key="ender.messenger.storage_config_invalid">Nastavitev čakalne vrste sporočila ni veljavna.</text>
+  <text key="ender.messenger.storage_incompatible">Vrsta sporočila ne more uporabiti izbranega pomnilnika.</text>
+</translations>

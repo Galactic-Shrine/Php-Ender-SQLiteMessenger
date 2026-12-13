@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Pesan ora bisa ditempah kanggo pemrosesan."
+ender.messenger.storage_config_invalid: "Konfigurasi kue pesan iku tidak sah."
+ender.messenger.storage_incompatible: "Pesan kue ora bisa nggunakake penyimpanan sing dipilih."

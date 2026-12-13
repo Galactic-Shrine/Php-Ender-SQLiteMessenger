@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "无法将信件保留给处理。",
+  "ender.messenger.storage_config_invalid": "消息队列配置无效。",
+  "ender.messenger.storage_incompatible": "信件队列不能使用选中的存储。"
+}

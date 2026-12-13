@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Bir mesaj işleme için rezerve edilemezdi.",
+  "ender.messenger.storage_config_invalid": "Mesaj kuyruğu yapılandırması geçersizdir.",
+  "ender.messenger.storage_incompatible": "Mesaj kuyruğu, seçilen depolamayı kullanamaz."
+}

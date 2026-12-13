@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "පණිවිඩය ප්රතිකාර සඳහා reserved විය නොහැකිය.",
+  "ender.messenger.storage_config_invalid": "පණිවිඩය කුසලාන පරිගණක අසාර්ථකයි.",
+  "ender.messenger.storage_incompatible": "පණිවිඩ කුසලානය තෝරාගත් ගබඩා භාවිතා නොකරයි."
+}

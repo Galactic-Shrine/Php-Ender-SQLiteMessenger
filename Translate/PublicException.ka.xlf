@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ka" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.messenger.claim_failed" xml:space="preserve"><source>A message could not be reserved for processing.</source><target>არასოდეს შეგიძლიათ გააკეთოთ რეგისტრაციის გარეშე რეგისტრაციის გარეშე რეგისტრაციის გარეშე.</target></trans-unit>
+      <trans-unit id="ender.messenger.storage_config_invalid" xml:space="preserve"><source>The message queue configuration is invalid.</source><target>The Message Queue Configuration (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) ფილმები ქართულად) ფილმები ქართულად ონლაინში ონლაინში ონლაინში ონლაინში ონლაინში ონლაინში ონლაინში</target></trans-unit>
+      <trans-unit id="ender.messenger.storage_incompatible" xml:space="preserve"><source>The message queue cannot use the selected storage.</source><target>არასოდეს შეგიძლიათ გამოიყენოთ არჩევნები არჩევნების საფუძველზე.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

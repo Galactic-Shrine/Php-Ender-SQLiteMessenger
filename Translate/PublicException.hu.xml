@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Egy üzenet nem tartható fenn feldolgozásra.</text>
+  <text key="ender.messenger.storage_config_invalid">Az üzenetsor konfigurációja érvénytelen.</text>
+  <text key="ender.messenger.storage_incompatible">Az üzenetsor nem tudja használni a kijelölt tárolót.</text>
+</translations>

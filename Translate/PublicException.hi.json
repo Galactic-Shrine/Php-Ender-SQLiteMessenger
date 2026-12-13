@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "एक संदेश प्रसंस्करण के लिए आरक्षित नहीं किया जा सकता है।",
+  "ender.messenger.storage_config_invalid": "संदेश कतार विन्यास अमान्य है।",
+  "ender.messenger.storage_incompatible": "संदेश कतार चयनित भंडारण का उपयोग नहीं कर सकता है।"
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ko" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.messenger.claim_failed" xml:space="preserve"><source>A message could not be reserved for processing.</source><target>메시지는 처리 할 수 없습니다.</target></trans-unit>
+      <trans-unit id="ender.messenger.storage_config_invalid" xml:space="preserve"><source>The message queue configuration is invalid.</source><target>메시지 큐 설정은 유효하지 않습니다.</target></trans-unit>
+      <trans-unit id="ender.messenger.storage_incompatible" xml:space="preserve"><source>The message queue cannot use the selected storage.</source><target>선택된 저장을 사용할 수 없습니다.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

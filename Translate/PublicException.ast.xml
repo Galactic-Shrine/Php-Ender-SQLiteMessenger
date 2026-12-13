@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Un mensaxe nun podía ser reserváu pa procesar.</text>
+  <text key="ender.messenger.storage_config_invalid">Establecimientu inscritu nel Rexistru d’Actividaes Turístiques del Principáu d’Asturies.</text>
+  <text key="ender.messenger.storage_incompatible">La cueva de mensaxe nun puede utilizar el almacenamientu escollíu.</text>
+</translations>

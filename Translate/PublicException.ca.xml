@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">No s&#x27; ha pogut reservar un missatge per a processar- lo.</text>
+  <text key="ender.messenger.storage_config_invalid">La configuració de la cua de missatges no és vàlida.</text>
+  <text key="ender.messenger.storage_incompatible">La cua de missatges no pot usar l&#x27; emmagatzematge seleccionat.</text>
+</translations>

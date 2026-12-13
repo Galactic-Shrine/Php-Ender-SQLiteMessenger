@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Správa nemôže byť vyhradená na spracovanie.</text>
+  <text key="ender.messenger.storage_config_invalid">Nastavenie frontu správy je neplatné.</text>
+  <text key="ender.messenger.storage_incompatible">fronty správ nemôžu použiť vybrané úložisko.</text>
+</translations>

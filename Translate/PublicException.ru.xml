@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Сообщение не может быть зарезервировано для обработки.</text>
+  <text key="ender.messenger.storage_config_invalid">Конфигурация очереди сообщений недействительна.</text>
+  <text key="ender.messenger.storage_incompatible">Очередь сообщений не может использовать выбранное хранилище.</text>
+</translations>

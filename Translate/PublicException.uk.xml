@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Не можна зарезервувати повідомлення для обробки.</text>
+  <text key="ender.messenger.storage_config_invalid">Конфігурація черги повідомлення недійсна.</text>
+  <text key="ender.messenger.storage_incompatible">Перевірка повідомлення не може використовувати вибране сховище.</text>
+</translations>

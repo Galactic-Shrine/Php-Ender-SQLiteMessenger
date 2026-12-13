@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Մեկ հաղորդագրություն չի կարող է պահանջվել գործարկման համար:</text>
+  <text key="ender.messenger.storage_config_invalid">Մարկոսյանը ցավով նշում է, որ Թուրքիայում ապրող հայաստանցի ծնողները չեն ցանկանում, որ իրենց զավակները հայկական դպրոցներ հաճախեն.</text>
+  <text key="ender.messenger.storage_incompatible">Հրատարակիչը չի կարող օգտագործել ընտրված սենյակը։</text>
+</translations>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Ujumbe hauwezi kuhifadhiwa kwa ajili ya usindikaji.</text>
+  <text key="ender.messenger.storage_config_invalid">Mpangilio wa mstari wa ujumbe ni batili.</text>
+  <text key="ender.messenger.storage_incompatible">Mstari wa ujumbe hauwezi kutumia hifadhi iliyochaguliwa.</text>
+</translations>

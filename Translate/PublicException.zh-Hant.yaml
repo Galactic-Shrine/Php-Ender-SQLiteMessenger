@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "有訊息無法被保留去處理。"
+ender.messenger.storage_config_invalid: "信件排行檔設定不合法。"
+ender.messenger.storage_incompatible: "信件列不能使用所選取的儲存。"

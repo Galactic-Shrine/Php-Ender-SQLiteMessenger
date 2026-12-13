@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Билдирүүнү иштетүү үчүн калтыруу мүмкүн эмес болчу.</text>
+  <text key="ender.messenger.storage_config_invalid">Билдирүү кезегинин конфигурациясы жараксыз.</text>
+  <text key="ender.messenger.storage_incompatible">Билдирүү кезеги тандалган сактагычты колдоно албайт.</text>
+</translations>

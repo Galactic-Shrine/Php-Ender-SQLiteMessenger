@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Ny hafatra dia tsy azo antoka ho an&#x27;ny fanodinana.</text>
+  <text key="ender.messenger.storage_config_invalid">Ny fametrahana ny fanehoan-kevitra dia tsy mety.</text>
+  <text key="ender.messenger.storage_incompatible">Ny antso dia tsy afaka mampiasa ny fametrahana ny fametrahana.</text>
+</translations>

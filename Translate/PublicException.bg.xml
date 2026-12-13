@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Съобщението не може да бъде запазено за обработка.</text>
+  <text key="ender.messenger.storage_config_invalid">Конфигурацията на опашката за съобщения е невалидна.</text>
+  <text key="ender.messenger.storage_incompatible">Опашката за съобщения не може да използва избраното съхранение.</text>
+</translations>

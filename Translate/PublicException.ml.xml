@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">ഒരു സന്ദേശം സംരക്ഷിക്കപ്പെടാൻ കഴിയില്ല.</text>
+  <text key="ender.messenger.storage_config_invalid">സന്ദേശം വൃത്തിയാകാനുള്ള ശേഖരം അവിശ്വസനമാണ്.</text>
+  <text key="ender.messenger.storage_incompatible">തിരഞ്ഞെടുപ്പിലെ മെഷീനുകൾ ഉപയോഗിക്കാൻ കഴിയില്ല.</text>
+</translations>

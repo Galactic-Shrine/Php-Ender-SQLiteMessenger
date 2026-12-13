@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Mesaĝo ne povus esti rezervita por prilaborado.",
+  "ender.messenger.storage_config_invalid": "La mesaĝa atendokonfiguracio estas malvalida.",
+  "ender.messenger.storage_incompatible": "La mesaĝo ne povas uzi la elektitan stokadon."
+}

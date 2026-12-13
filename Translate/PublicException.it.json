@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Un messaggio non potrebbe essere riservato al trattamento.",
+  "ender.messenger.storage_config_invalid": "La configurazione della coda dei messaggi non è valida.",
+  "ender.messenger.storage_incompatible": "La coda dei messaggi non può utilizzare l'archiviazione selezionata."
+}

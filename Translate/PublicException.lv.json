@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Vēstuli neizdevās rezervēt apstrādei.",
+  "ender.messenger.storage_config_invalid": "Vēstuļu rindas konfigurācija nav derīga.",
+  "ender.messenger.storage_incompatible": "Vēstuļu rinda nevar izmantot izvēlēto krātuvi."
+}

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace GalacticShrine\Ender\Bridge\SQLiteMessenger;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\Contracts\Identity\IdentifierFactoryInterface;
 use GalacticShrine\Ender\Messenger\Envelope;
 use GalacticShrine\Ender\Messenger\Serialization\MessageCodecInterface;
@@ -33,11 +34,25 @@ final class SqliteTransport implements TransportInterface
         private readonly ?\Closure $Clock = null,
     ) {
         if ($this->Database->getAttribute(PDO::ATTR_DRIVER_NAME) !== 'sqlite') {
-            throw new InvalidArgumentException('Only PDO SQLite connections are supported.');
+            $Exception = new InvalidArgumentException('Only PDO SQLite connections are supported.');
+            if (class_exists(ExceptionMessages::class)) {
+                ExceptionMessages::Attach(
+                    $Exception,
+                    'ender.messenger.storage_incompatible',
+                );
+            }
+            throw $Exception;
         }
         if (!preg_match('/^[A-Za-z0-9_.-]{1,128}$/D', $Queue)
             || $VisibilityTimeout < 1 || $MaxAttempts < 1) {
-            throw new InvalidArgumentException('Invalid queue configuration.');
+            $Exception = new InvalidArgumentException('Invalid queue configuration.');
+            if (class_exists(ExceptionMessages::class)) {
+                ExceptionMessages::Attach(
+                    $Exception,
+                    'ender.messenger.storage_config_invalid',
+                );
+            }
+            throw $Exception;
         }
         $this->Database->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
         $this->Database->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
@@ -94,7 +109,16 @@ final class SqliteTransport implements TransportInterface
             $Update = $this->Database->prepare("UPDATE ender_messages SET status='reserved', claimed_until=?,
                 claim_token=?, attempts=attempts+1 WHERE id_type=? AND id_value=? AND status='queued'");
             $Update->execute([$Now + $this->VisibilityTimeout, $Token, $Row['id_type'], $Row['id_value']]);
-            if ($Update->rowCount() !== 1) { throw new LogicException('Claim failed.'); }
+            if ($Update->rowCount() !== 1) {
+                $Exception = new LogicException('Claim failed.');
+                if (class_exists(ExceptionMessages::class)) {
+                    ExceptionMessages::Attach(
+                        $Exception,
+                        'ender.messenger.claim_failed',
+                    );
+                }
+                throw $Exception;
+            }
             $this->Database->commit();
         } catch (Throwable $Error) {
             if ($this->Database->inTransaction()) { $this->Database->rollBack(); }
@@ -103,7 +127,14 @@ final class SqliteTransport implements TransportInterface
         try {
             $Id = $this->Ids->FromString($Row['id_value']);
             if ($Id->GetType() !== $Row['id_type']) {
-                throw new LogicException('Stored identifier provider does not match the configured factory.');
+                $Exception = new LogicException('Stored identifier provider does not match the configured factory.');
+                if (class_exists(ExceptionMessages::class)) {
+                    ExceptionMessages::Attach(
+                        $Exception,
+                        'ender.messenger.identifier_incompatible',
+                    );
+                }
+                throw $Exception;
             }
             $Envelope = new Envelope($Id, $this->Codec->Decode($Row['message_type'], $Row['payload']));
         } catch (Throwable $Error) {
@@ -126,7 +157,16 @@ final class SqliteTransport implements TransportInterface
             AND claim_token=? AND claimed_until>?");
         $Query->execute([$Envelope->Id->GetType(), $Envelope->Id->ToStorageString(), $this->Queue,
             $Pending['token'], $this->Now()]);
-        if ($Query->rowCount() !== 1) { throw new LogicException('Message lease expired or was claimed elsewhere.'); }
+        if ($Query->rowCount() !== 1) {
+            $Exception = new LogicException('Message lease expired or was claimed elsewhere.');
+            if (class_exists(ExceptionMessages::class)) {
+                ExceptionMessages::Attach(
+                    $Exception,
+                    'ender.messenger.delivery_lease_lost',
+                );
+            }
+            throw $Exception;
+        }
         unset($this->Pending[$this->Key($Envelope)]);
     }
 
@@ -141,7 +181,16 @@ final class SqliteTransport implements TransportInterface
         $Query->execute([$Requeue ? 'yes' : 'no', $this->MaxAttempts, $this->Now(),
             $Envelope->Id->GetType(), $Envelope->Id->ToStorageString(), $this->Queue,
             $Pending['token'], $this->Now()]);
-        if ($Query->rowCount() !== 1) { throw new LogicException('Message lease expired or was claimed elsewhere.'); }
+        if ($Query->rowCount() !== 1) {
+            $Exception = new LogicException('Message lease expired or was claimed elsewhere.');
+            if (class_exists(ExceptionMessages::class)) {
+                ExceptionMessages::Attach(
+                    $Exception,
+                    'ender.messenger.delivery_lease_lost',
+                );
+            }
+            throw $Exception;
+        }
         unset($this->Pending[$this->Key($Envelope)]);
     }
 
@@ -167,7 +216,14 @@ final class SqliteTransport implements TransportInterface
     {
         $Pending = $this->Pending[$this->Key($Envelope)] ?? null;
         if ($Pending === null || $Pending['envelope'] !== $Envelope) {
-            throw new LogicException('Envelope is not pending in this transport instance.');
+            $Exception = new LogicException('Envelope is not pending in this transport instance.');
+            if (class_exists(ExceptionMessages::class)) {
+                ExceptionMessages::Attach(
+                    $Exception,
+                    'ender.messenger.delivery_owner_invalid',
+                );
+            }
+            throw $Exception;
         }
         return $Pending;
     }

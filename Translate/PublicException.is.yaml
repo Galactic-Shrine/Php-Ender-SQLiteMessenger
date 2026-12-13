@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Maður gæti ekki verið bjargað fyrir meðferð."
+ender.messenger.storage_config_invalid: "Sögn skilaboð er óþægilegt."
+ender.messenger.storage_incompatible: "The skilaboð er ekki hægt að nota valið lagring."

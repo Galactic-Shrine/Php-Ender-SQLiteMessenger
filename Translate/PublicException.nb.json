@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "En melding kan ikke reserveres til behandling.",
+  "ender.messenger.storage_config_invalid": "Meldingskøkonfigurasjonen er ugyldig.",
+  "ender.messenger.storage_incompatible": "Meldingskøen kan ikke bruke det valgte lageret."
+}

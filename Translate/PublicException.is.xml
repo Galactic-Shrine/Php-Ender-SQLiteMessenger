@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Maður gæti ekki verið bjargað fyrir meðferð.</text>
+  <text key="ender.messenger.storage_config_invalid">Sögn skilaboð er óþægilegt.</text>
+  <text key="ender.messenger.storage_incompatible">The skilaboð er ekki hægt að nota valið lagring.</text>
+</translations>

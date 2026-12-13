@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "A message could not be reserved for processing.",
+  "ender.messenger.storage_config_invalid": "The message queue configuration is invalid.",
+  "ender.messenger.storage_incompatible": "The message queue cannot use the selected storage."
+}

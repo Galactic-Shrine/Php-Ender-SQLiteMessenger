@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">有訊息無法被保留去處理。</text>
+  <text key="ender.messenger.storage_config_invalid">信件排行檔設定不合法。</text>
+  <text key="ender.messenger.storage_incompatible">信件列不能使用所選取的儲存。</text>
+</translations>

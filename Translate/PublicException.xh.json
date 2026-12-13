@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "I-message ayisetyenziselwa ukutya.",
+  "ender.messenger.storage_config_invalid": "I-message queue iifundo ye-invalid.",
+  "ender.messenger.storage_incompatible": "I-message queue ayisebenzisa iinkcukacha ye-selected."
+}

@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Un mesaj nu putea fi rezervat pentru procesare."
+ender.messenger.storage_config_invalid: "Configurația cozii mesajului este invalidă."
+ender.messenger.storage_incompatible: "Coada de mesaje nu poate utiliza stocarea selectată."

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">පණිවිඩය ප්රතිකාර සඳහා reserved විය නොහැකිය.</text>
+  <text key="ender.messenger.storage_config_invalid">පණිවිඩය කුසලාන පරිගණක අසාර්ථකයි.</text>
+  <text key="ender.messenger.storage_incompatible">පණිවිඩ කුසලානය තෝරාගත් ගබඩා භාවිතා නොකරයි.</text>
+</translations>

@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Податоците не можат да бидат резервирани за обработка.",
+  "ender.messenger.storage_config_invalid": "Конфигурацијата на пораката е невалидна.",
+  "ender.messenger.storage_incompatible": "Податоците не можат да го користат избраното складирање."
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Laiško negalima rezervuoti apdorojimui.</text>
+  <text key="ender.messenger.storage_config_invalid">Laiško eilės konfigūracija yra netinkama.</text>
+  <text key="ender.messenger.storage_incompatible">Laiško eilėje negalima naudoti pasirinktos saugyklos.</text>
+</translations>

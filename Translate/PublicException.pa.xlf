@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="pa" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.messenger.claim_failed" xml:space="preserve"><source>A message could not be reserved for processing.</source><target>ਇੱਕ ਸੰਪਰਕ ਨੂੰ ਪ੍ਰਬੰਧ ਕਰਨ ਲਈ ਹੁਣੇ ਹੀ ਹੱਲ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.messenger.storage_config_invalid" xml:space="preserve"><source>The message queue configuration is invalid.</source><target>ਸੰਪਰਕ ਕੰਬਾਈ ਕੰਬਾਈ ਕੰਬਾਈ ਕੰਬਾਈ ਕੰਬਾਈ ਕੰਬਾਈ ਕੰਬਾਈ ਕੰਬਾਈ</target></trans-unit>
+      <trans-unit id="ender.messenger.storage_incompatible" xml:space="preserve"><source>The message queue cannot use the selected storage.</source><target>ਨਕਸ਼ੇ ਕੂਹਨ ਦੀ ਚੋਣ ਨੂੰ ਵਰਤਣ ਦੀ ਲੋੜ ਹੈ.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "No se puede reservar un mensaje para el procesamiento."
+ender.messenger.storage_config_invalid: "La configuración de la cola del mensaje es inválida."
+ender.messenger.storage_incompatible: "La cola del mensaje no puede utilizar el almacenamiento seleccionado."

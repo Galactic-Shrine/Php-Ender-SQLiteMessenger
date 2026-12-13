@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Viestiä ei voitu varata käsittelyyn."
+ender.messenger.storage_config_invalid: "Viestijonon asetus on virheellinen."
+ender.messenger.storage_incompatible: "Viestijono ei voi käyttää valittua tallennustilaa."

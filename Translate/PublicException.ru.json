@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Сообщение не может быть зарезервировано для обработки.",
+  "ender.messenger.storage_config_invalid": "Конфигурация очереди сообщений недействительна.",
+  "ender.messenger.storage_incompatible": "Очередь сообщений не может использовать выбранное хранилище."
+}

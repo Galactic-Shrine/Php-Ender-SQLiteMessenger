@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ml" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.messenger.claim_failed" xml:space="preserve"><source>A message could not be reserved for processing.</source><target>ഒരു സന്ദേശം സംരക്ഷിക്കപ്പെടാൻ കഴിയില്ല.</target></trans-unit>
+      <trans-unit id="ender.messenger.storage_config_invalid" xml:space="preserve"><source>The message queue configuration is invalid.</source><target>സന്ദേശം വൃത്തിയാകാനുള്ള ശേഖരം അവിശ്വസനമാണ്.</target></trans-unit>
+      <trans-unit id="ender.messenger.storage_incompatible" xml:space="preserve"><source>The message queue cannot use the selected storage.</source><target>തിരഞ്ഞെടുപ്പിലെ മെഷീനുകൾ ഉപയോഗിക്കാൻ കഴിയില്ല.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

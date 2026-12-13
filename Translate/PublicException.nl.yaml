@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Een bericht kon niet worden gereserveerd voor verwerking."
+ender.messenger.storage_config_invalid: "De configuratie van de berichtenwachtrij is ongeldig."
+ender.messenger.storage_incompatible: "De berichtenwachtrij kan de geselecteerde opslag niet gebruiken."

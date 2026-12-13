@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Ένα μήνυμα δεν μπορεί να κρατηθεί για επεξεργασία."
+ender.messenger.storage_config_invalid: "Οι ρυθμίσεις της ουράς μηνυμάτων είναι άκυρες."
+ender.messenger.storage_incompatible: "Η ουρά μηνύματος δεν μπορεί να χρησιμοποιήσει την επιλεγμένη αποθήκευση."

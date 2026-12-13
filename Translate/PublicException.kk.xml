@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Көңілді сергітерлік әндер шырқалып, биленді.</text>
+  <text key="ender.messenger.storage_config_invalid">Содан соң, бір-бірінен бір-бірінен бір-бірінен бір-бірінен бір-бірінен бір-бірінен бір</text>
+  <text key="ender.messenger.storage_incompatible">Қаланың ең айқын көргенде, ол жасайды не айталады.</text>
+</translations>

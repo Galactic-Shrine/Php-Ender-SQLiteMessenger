@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Un messatge pòt pas èsser reservat per lo processament.</text>
+  <text key="ender.messenger.storage_config_invalid">La configuracion del messatge es invalida.</text>
+  <text key="ender.messenger.storage_incompatible">L&#x27;escòla de messatge pòt pas utilizar lo stockage seleccionat.</text>
+</translations>

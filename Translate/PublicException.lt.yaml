@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Laiško negalima rezervuoti apdorojimui."
+ender.messenger.storage_config_invalid: "Laiško eilės konfigūracija yra netinkama."
+ender.messenger.storage_incompatible: "Laiško eilėje negalima naudoti pasirinktos saugyklos."

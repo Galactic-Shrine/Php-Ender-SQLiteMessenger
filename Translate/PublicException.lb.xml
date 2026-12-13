@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Et kann eng Meldung fir Verarbeitung reservéiert ginn.</text>
+  <text key="ender.messenger.storage_config_invalid">De Message Queue Konfiguratioun ass invalid.</text>
+  <text key="ender.messenger.storage_incompatible">D&#x27;Message Coue kann déi ausgewählte Storage net benotzen.</text>
+</translations>

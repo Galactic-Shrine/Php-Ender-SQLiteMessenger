@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "No s' ha pogut reservar un missatge per a processar- lo.",
+  "ender.messenger.storage_config_invalid": "La configuració de la cua de missatges no és vàlida.",
+  "ender.messenger.storage_incompatible": "La cua de missatges no pot usar l' emmagatzematge seleccionat."
+}

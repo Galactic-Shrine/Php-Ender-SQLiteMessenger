@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">処理のために、メッセージは予約できませんでした。</text>
+  <text key="ender.messenger.storage_config_invalid">メッセージキューの設定は無効です。</text>
+  <text key="ender.messenger.storage_incompatible">メッセージキューは、選択したストレージを使用できません。</text>
+</translations>

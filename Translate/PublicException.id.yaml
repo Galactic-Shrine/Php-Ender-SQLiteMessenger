@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Sebuah pesan tidak dapat dipesan untuk diproses."
+ender.messenger.storage_config_invalid: "Konfigurasi antrian pesan tidak valid."
+ender.messenger.storage_incompatible: "Antrian pesan tidak dapat menggunakan penyimpanan yang dipilih."

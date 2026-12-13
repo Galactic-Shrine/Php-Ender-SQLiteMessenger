@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Een bericht kon niet worden gereserveerd voor verwerking.</text>
+  <text key="ender.messenger.storage_config_invalid">De configuratie van de berichtenwachtrij is ongeldig.</text>
+  <text key="ender.messenger.storage_incompatible">De berichtenwachtrij kan de geselecteerde opslag niet gebruiken.</text>
+</translations>

@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Eine Nachricht konnte nicht für die Verarbeitung reserviert werden."
+ender.messenger.storage_config_invalid: "Die Konfiguration der Nachrichtenwarteschlange ist ungültig."
+ender.messenger.storage_incompatible: "Die Nachrichtenwarteschlange kann den ausgewählten Speicher nicht verwenden."

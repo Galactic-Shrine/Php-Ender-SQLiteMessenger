@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Zpráva nemohla být vyhrazena pro zpracování."
+ender.messenger.storage_config_invalid: "Konfigurace fronty zpráv je neplatná."
+ender.messenger.storage_incompatible: "Fronta zpráv nemůže použít zvolené úložiště."

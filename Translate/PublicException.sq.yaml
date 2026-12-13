@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Një mesazh nuk mund të rezervohet për proçesim."
+ender.messenger.storage_config_invalid: "Konfigurimi i rreshtit të mesazhit është i pavlefshëm."
+ender.messenger.storage_incompatible: "Përkujtesa e mesazhit nuk mund të përdorë magazinën e zgjedhur."

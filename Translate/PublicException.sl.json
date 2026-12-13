@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Sporočila ni bilo mogoče rezervirati za obdelavo.",
+  "ender.messenger.storage_config_invalid": "Nastavitev čakalne vrste sporočila ni veljavna.",
+  "ender.messenger.storage_incompatible": "Vrsta sporočila ne more uporabiti izbranega pomnilnika."
+}

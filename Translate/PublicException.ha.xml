@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">A message zai iya sa&#x27;an aiki a kan.</text>
+  <text key="ender.messenger.storage_config_invalid">The message queue configuration ne mai kyau.</text>
+  <text key="ender.messenger.storage_incompatible">The message cheue ne ka iya amfani da sauke kayan aiki.</text>
+</translations>

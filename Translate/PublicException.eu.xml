@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Ezin izan da mezu bat gorde prozesatzeko.</text>
+  <text key="ender.messenger.storage_config_invalid">Mezuaren ilararen konfigurazioa ez da baliozkoa.</text>
+  <text key="ender.messenger.storage_incompatible">Mezu-ilarak ezin du hautatutako biltegia erabili.</text>
+</translations>

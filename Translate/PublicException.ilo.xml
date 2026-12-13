@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Ti maysa a mensahe ket saan a mangay-ayat iti processing.</text>
+  <text key="ender.messenger.storage_config_invalid">Agbiruk iti konfiguración ti message queue.</text>
+  <text key="ender.messenger.storage_incompatible">Ti mensahe ket addaan iti selected storage.</text>
+</translations>

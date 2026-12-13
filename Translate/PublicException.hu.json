@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Egy üzenet nem tartható fenn feldolgozásra.",
+  "ender.messenger.storage_config_invalid": "Az üzenetsor konfigurációja érvénytelen.",
+  "ender.messenger.storage_incompatible": "Az üzenetsor nem tudja használni a kijelölt tárolót."
+}

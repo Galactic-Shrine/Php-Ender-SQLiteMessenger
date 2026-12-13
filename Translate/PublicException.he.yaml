@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "הודעה לא ניתן להזמין לעיבוד."
+ender.messenger.storage_config_invalid: "תצורת תור ההודעות אינה בתוקף."
+ender.messenger.storage_incompatible: "תור ההודעה אינו יכול להשתמש באחסון שנבחר."

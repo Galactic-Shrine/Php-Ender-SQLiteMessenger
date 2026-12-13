@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">ສະພາບອາກາດທີ່ບໍ່ສາມາດໄດ້ຮັບການປິ່ນປົວສໍາລັບການປິ່ນປົວ.</text>
+  <text key="ender.messenger.storage_config_invalid">ລະຫັດການປະໂຫຍດການປະໂຫຍດແມ່ນ invalid.</text>
+  <text key="ender.messenger.storage_incompatible">ສະຫນັບສະຫນູນສະພາບແວດລ້ອມສະພາບແວດລ້ອມສະພາບແວດລ້ອມສະພາບແວດລ້ອມສະພາບແວດລ້ອມ</text>
+</translations>

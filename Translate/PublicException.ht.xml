@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Yon mesaj pa ka reserve pou pwosesis.</text>
+  <text key="ender.messenger.storage_config_invalid">konfigirasyon la nan mesaj la se invalid.</text>
+  <text key="ender.messenger.storage_incompatible">Pwodwi nan mesaj yo pa ka sèvi ak depans seleksyon.</text>
+</translations>

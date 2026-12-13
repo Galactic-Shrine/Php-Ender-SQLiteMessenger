@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Податоците не можат да бидат резервирани за обработка.</text>
+  <text key="ender.messenger.storage_config_invalid">Конфигурацијата на пораката е невалидна.</text>
+  <text key="ender.messenger.storage_incompatible">Податоците не можат да го користат избраното складирање.</text>
+</translations>

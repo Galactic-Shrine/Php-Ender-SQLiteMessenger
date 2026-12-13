@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Bir mesaj işleme için rezerve edilemezdi.</text>
+  <text key="ender.messenger.storage_config_invalid">Mesaj kuyruğu yapılandırması geçersizdir.</text>
+  <text key="ender.messenger.storage_incompatible">Mesaj kuyruğu, seçilen depolamayı kullanamaz.</text>
+</translations>

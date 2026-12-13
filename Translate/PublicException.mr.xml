@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">एक संदेश प्रसंस्करणसाठी आरक्षित होऊ शकत नाही.</text>
+  <text key="ender.messenger.storage_config_invalid">संदेश क्यूई कॉन्फ़िगरेशन अयोग्य आहे.</text>
+  <text key="ender.messenger.storage_incompatible">संदेश क्यूईने चुकलेल्या स्टोरेज वापरू शकत नाही.</text>
+</translations>

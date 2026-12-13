@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Non se pode gardar unha mensaxe para o procesamento.</text>
+  <text key="ender.messenger.storage_config_invalid">A configuración da cola de mensaxe é inválida.</text>
+  <text key="ender.messenger.storage_incompatible">A cola da mensaxe non pode utilizar o almacenamento seleccionado.</text>
+</translations>

@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Un messatge pòt pas èsser reservat per lo processament.",
+  "ender.messenger.storage_config_invalid": "La configuracion del messatge es invalida.",
+  "ender.messenger.storage_incompatible": "L'escòla de messatge pòt pas utilizar lo stockage seleccionat."
+}

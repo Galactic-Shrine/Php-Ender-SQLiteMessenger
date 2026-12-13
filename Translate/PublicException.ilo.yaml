@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Ti maysa a mensahe ket saan a mangay-ayat iti processing."
+ender.messenger.storage_config_invalid: "Agbiruk iti konfiguración ti message queue."
+ender.messenger.storage_incompatible: "Ti mensahe ket addaan iti selected storage."

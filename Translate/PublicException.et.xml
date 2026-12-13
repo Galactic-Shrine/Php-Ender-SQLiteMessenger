@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Sõnumit ei saa reserveerida töötlemiseks.</text>
+  <text key="ender.messenger.storage_config_invalid">Kirjajärjekorra seadistus on vigane.</text>
+  <text key="ender.messenger.storage_incompatible">Teate järjekord ei saa kasutada valitud salvestusruumi.</text>
+</translations>

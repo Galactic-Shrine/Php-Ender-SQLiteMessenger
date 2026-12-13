@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="kn" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.messenger.claim_failed" xml:space="preserve"><source>A message could not be reserved for processing.</source><target>ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆ</target></trans-unit>
+      <trans-unit id="ender.messenger.storage_config_invalid" xml:space="preserve"><source>The message queue configuration is invalid.</source><target>Subscribe to Filmibeat Kannada ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ ಸ್ಯಾಂಡಲ್ ವುಡ್ ನಲ್ಲಿ.</target></trans-unit>
+      <trans-unit id="ender.messenger.storage_incompatible" xml:space="preserve"><source>The message queue cannot use the selected storage.</source><target>ಕ್ಯಾಮೆರಾಗಳು ಮತ್ತು ಕ್ಯಾಮೆರಾಗಳು ಕ್ಯಾಮೆರಾಗಳು ಕ್ಯಾಮೆರಾಗಳು ಕ್ಯಾಮೆರಾಗಳು ಕ್ಯಾಮೆರಾಗಳು ಕ್ಯಾಮೆರಾಗಳು ಕ್ಯಾಮೆರಾಗಳು ಕ್ಯಾಮೆರಾಗಳು ಕ್ಯಾಮೆರಾಗಳು</target></trans-unit>
+    </body>
+  </file>
+</xliff>

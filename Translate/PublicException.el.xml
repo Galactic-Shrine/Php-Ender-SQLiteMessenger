@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Ένα μήνυμα δεν μπορεί να κρατηθεί για επεξεργασία.</text>
+  <text key="ender.messenger.storage_config_invalid">Οι ρυθμίσεις της ουράς μηνυμάτων είναι άκυρες.</text>
+  <text key="ender.messenger.storage_incompatible">Η ουρά μηνύματος δεν μπορεί να χρησιμοποιήσει την επιλεγμένη αποθήκευση.</text>
+</translations>

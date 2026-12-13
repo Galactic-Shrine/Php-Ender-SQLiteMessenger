@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">ไม่สามารถเก็บจดหมายสําหรับประมวลผลได้</text>
+  <text key="ender.messenger.storage_config_invalid">การปรับแต่งคิวจดหมายไม่ถูกต้อง</text>
+  <text key="ender.messenger.storage_incompatible">ไม่สามารถใช้คิวจดหมายเพื่อใช้จัดเก็บจดหมายที่เลือกไว้ได้</text>
+</translations>

@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Послање се не може резервисати за обраду.",
+  "ender.messenger.storage_config_invalid": "Конфигурација поруке је немогућа.",
+  "ender.messenger.storage_incompatible": "Порука за поруку не може користити одабрано складиштење."
+}

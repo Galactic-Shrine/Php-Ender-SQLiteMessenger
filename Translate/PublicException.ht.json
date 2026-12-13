@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Yon mesaj pa ka reserve pou pwosesis.",
+  "ender.messenger.storage_config_invalid": "konfigirasyon la nan mesaj la se invalid.",
+  "ender.messenger.storage_incompatible": "Pwodwi nan mesaj yo pa ka sèvi ak depans seleksyon."
+}

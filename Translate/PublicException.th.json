@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "ไม่สามารถเก็บจดหมายสําหรับประมวลผลได้",
+  "ender.messenger.storage_config_invalid": "การปรับแต่งคิวจดหมายไม่ถูกต้อง",
+  "ender.messenger.storage_incompatible": "ไม่สามารถใช้คิวจดหมายเพื่อใช้จัดเก็บจดหมายที่เลือกไว้ได้"
+}

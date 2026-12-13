@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">&#x27;N boodskap kan nie vir verwerking reserveer word nie.</text>
+  <text key="ender.messenger.storage_config_invalid">Die boodskap wat konfigureer is onvoldoende.</text>
+  <text key="ender.messenger.storage_incompatible">Die boodskap kan nie die geselekte opslag gebruik nie.</text>
+</translations>

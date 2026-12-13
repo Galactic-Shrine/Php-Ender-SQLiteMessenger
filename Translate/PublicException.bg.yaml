@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Съобщението не може да бъде запазено за обработка."
+ender.messenger.storage_config_invalid: "Конфигурацията на опашката за съобщения е невалидна."
+ender.messenger.storage_incompatible: "Опашката за съобщения не може да използва избраното съхранение."

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">I-message ayikuthunyelwe ku-processing.</text>
+  <text key="ender.messenger.storage_config_invalid">I-configuration ye-message queue kuyinto ibhizinisi.</text>
+  <text key="ender.messenger.storage_incompatible">I-message queue ayisebenzisa i-Speed ye-selected.</text>
+</translations>

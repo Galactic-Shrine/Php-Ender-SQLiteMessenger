@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Ang isang mensahe ay hindi maaaring ireserba para sa pagpoproseso."
+ender.messenger.storage_config_invalid: "Walang bisa ang mensahe hinggil sa pagkakaayos ng mensahe."
+ender.messenger.storage_incompatible: "Hindi maaaring gamitin ng message queue ang napiling imbakan."

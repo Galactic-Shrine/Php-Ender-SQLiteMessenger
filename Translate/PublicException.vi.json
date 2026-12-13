@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Không thể để dành một thông điệp để xử lý.",
+  "ender.messenger.storage_config_invalid": "Cấu hình hàng đợi thông điệp không hợp lệ.",
+  "ender.messenger.storage_incompatible": "Hàng đợi thông điệp không thể dùng kho đã chọn."
+}

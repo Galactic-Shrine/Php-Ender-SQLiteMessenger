@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Un message n’a pas pu être réservé pour traitement.</text>
+  <text key="ender.messenger.storage_config_invalid">La configuration de la file de messages est invalide.</text>
+  <text key="ender.messenger.storage_incompatible">La file de messages ne peut pas utiliser le stockage sélectionné.</text>
+</translations>

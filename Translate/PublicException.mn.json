@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Бүтээгдэхүүний үйл явц нь та наргүй байх болно.",
+  "ender.messenger.storage_config_invalid": "Зөвлөгөө ширээний конфигурацийн ямар ч юм.",
+  "ender.messenger.storage_incompatible": "Эдүүлбэр нь сонголттай дэлгүүр ашиглаж болно."
+}

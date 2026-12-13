@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">هڪ پيغام معالج لاءِ محفوظ نه ڪيو وڃي.</text>
+  <text key="ender.messenger.storage_config_invalid">پيغام جو کنڪشن ناممکن آهي.</text>
+  <text key="ender.messenger.storage_incompatible">پيغام جي چوڪ انتخابي ذخير استعمال نه ڪري ٿو.</text>
+</translations>

@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Sõnumit ei saa reserveerida töötlemiseks."
+ender.messenger.storage_config_invalid: "Kirjajärjekorra seadistus on vigane."
+ender.messenger.storage_incompatible: "Teate järjekord ei saa kasutada valitud salvestusruumi."

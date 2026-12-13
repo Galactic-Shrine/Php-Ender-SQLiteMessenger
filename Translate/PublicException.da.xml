@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">En meddelelse kunne ikke reserveres til behandling.</text>
+  <text key="ender.messenger.storage_config_invalid">Konfigurationen af brevkøen er ugyldig.</text>
+  <text key="ender.messenger.storage_incompatible">Brevkøen kan ikke bruge den valgte opbevaring.</text>
+</translations>

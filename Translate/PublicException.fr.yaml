@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Un message n’a pas pu être réservé pour traitement."
+ender.messenger.storage_config_invalid: "La configuration de la file de messages est invalide."
+ender.messenger.storage_incompatible: "La file de messages ne peut pas utiliser le stockage sélectionné."

@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "In beskriuwing waard no reservearre foar de proses."
+ender.messenger.storage_config_invalid: "De messenger queue konfiguraasje is invalid."
+ender.messenger.storage_incompatible: "De beskriuwingskouei kinne jo de selektearre opslaap brûke."

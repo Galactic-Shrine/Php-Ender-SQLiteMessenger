@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "پیام را نمی توان برای پردازش رزرو کرد."
+ender.messenger.storage_config_invalid: "تنظیمات صف پیام بی اعتبار است."
+ender.messenger.storage_incompatible: "صف پیام نمی تواند از ذخیره سازی انتخاب شده استفاده کند."

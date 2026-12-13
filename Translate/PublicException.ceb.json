@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Ang mensahe mao ang wala sa reservation alang sa pagproseso.",
+  "ender.messenger.storage_config_invalid": "Ang configuration sa message queue mao ang invalid.",
+  "ender.messenger.storage_incompatible": "Ang mga mensahe nga pinulongan mao ang usa ka usa ka selected storage."
+}

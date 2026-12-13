@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "処理のために、メッセージは予約できませんでした。",
+  "ender.messenger.storage_config_invalid": "メッセージキューの設定は無効です。",
+  "ender.messenger.storage_incompatible": "メッセージキューは、選択したストレージを使用できません。"
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Ett meddelande kunde inte reserveras för bearbetning.</text>
+  <text key="ender.messenger.storage_config_invalid">Budskapskökonfigurationen är ogiltig.</text>
+  <text key="ender.messenger.storage_incompatible">Budskapsköen kan inte använda den valda lagringen.</text>
+</translations>

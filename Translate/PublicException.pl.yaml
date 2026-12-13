@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Wiadomość nie może być zarezerwowana do przetwarzania."
+ender.messenger.storage_config_invalid: "Konfiguracja kolejki wiadomości jest nieprawidłowa."
+ender.messenger.storage_incompatible: "Kolejka wiadomości nie może korzystać z wybranej pamięci masowej."

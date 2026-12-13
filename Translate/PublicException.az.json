@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Bir mesaj emal üçün rezervasiya edilməyə bilər.",
+  "ender.messenger.storage_config_invalid": "Mesaj sıra konfiqurasiyası etibarlıdır.",
+  "ender.messenger.storage_incompatible": "mesaj sıra seçilmiş saxlama istifadə edə bilər."
+}

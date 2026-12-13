@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">메시지는 처리 할 수 없습니다.</text>
+  <text key="ender.messenger.storage_config_invalid">메시지 큐 설정은 유효하지 않습니다.</text>
+  <text key="ender.messenger.storage_incompatible">선택된 저장을 사용할 수 없습니다.</text>
+</translations>

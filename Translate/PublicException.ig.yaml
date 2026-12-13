@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Ọ bụrụ na a message na-agba ọsọ na-agba ọsọ na-agba ọsọ."
+ender.messenger.storage_config_invalid: "The message queue configuration bụ nnukwu."
+ender.messenger.storage_incompatible: "The message cheue nwere ike na-eme ka a na-eji nchekwa."

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Eine Nachricht konnte nicht für die Verarbeitung reserviert werden.</text>
+  <text key="ender.messenger.storage_config_invalid">Die Konfiguration der Nachrichtenwarteschlange ist ungültig.</text>
+  <text key="ender.messenger.storage_incompatible">Die Nachrichtenwarteschlange kann den ausgewählten Speicher nicht verwenden.</text>
+</translations>

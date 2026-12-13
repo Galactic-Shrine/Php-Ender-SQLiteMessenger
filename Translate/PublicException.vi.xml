@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Không thể để dành một thông điệp để xử lý.</text>
+  <text key="ender.messenger.storage_config_invalid">Cấu hình hàng đợi thông điệp không hợp lệ.</text>
+  <text key="ender.messenger.storage_incompatible">Hàng đợi thông điệp không thể dùng kho đã chọn.</text>
+</translations>

@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Ett meddelande kunde inte reserveras för bearbetning."
+ender.messenger.storage_config_invalid: "Budskapskökonfigurationen är ogiltig."
+ender.messenger.storage_incompatible: "Budskapsköen kan inte använda den valda lagringen."

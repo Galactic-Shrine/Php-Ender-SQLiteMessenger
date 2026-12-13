@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Un messaggio non potrebbe essere riservato al trattamento.</text>
+  <text key="ender.messenger.storage_config_invalid">La configurazione della coda dei messaggi non è valida.</text>
+  <text key="ender.messenger.storage_incompatible">La coda dei messaggi non può utilizzare l&#x27;archiviazione selezionata.</text>
+</translations>

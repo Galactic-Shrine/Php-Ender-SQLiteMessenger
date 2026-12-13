@@ -1,0 +1,4 @@
+{
+  "ender.messenger.claim_failed": "Tha e a message a tha iad fìor.",
+  "ender.messenger.storage_incompatible": "The messenger queue can't use the selected storage."
+}

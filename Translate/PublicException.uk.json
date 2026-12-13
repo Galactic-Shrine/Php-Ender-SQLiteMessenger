@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Не можна зарезервувати повідомлення для обробки.",
+  "ender.messenger.storage_config_invalid": "Конфігурація черги повідомлення недійсна.",
+  "ender.messenger.storage_incompatible": "Перевірка повідомлення не може використовувати вибране сховище."
+}

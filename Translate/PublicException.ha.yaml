@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "A message zai iya sa'an aiki a kan."
+ender.messenger.storage_config_invalid: "The message queue configuration ne mai kyau."
+ender.messenger.storage_incompatible: "The message cheue ne ka iya amfani da sauke kayan aiki."

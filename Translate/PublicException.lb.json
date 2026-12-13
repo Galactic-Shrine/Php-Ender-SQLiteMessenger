@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Et kann eng Meldung fir Verarbeitung reservéiert ginn.",
+  "ender.messenger.storage_config_invalid": "De Message Queue Konfiguratioun ass invalid.",
+  "ender.messenger.storage_incompatible": "D'Message Coue kann déi ausgewählte Storage net benotzen."
+}

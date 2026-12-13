@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">Wiadomość nie może być zarezerwowana do przetwarzania.</text>
+  <text key="ender.messenger.storage_config_invalid">Konfiguracja kolejki wiadomości jest nieprawidłowa.</text>
+  <text key="ender.messenger.storage_incompatible">Kolejka wiadomości nie może korzystać z wybranej pamięci masowej.</text>
+</translations>

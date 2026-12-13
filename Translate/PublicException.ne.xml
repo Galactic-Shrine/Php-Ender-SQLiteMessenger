@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.claim_failed">एक संदेश प्रसंस्करणको लागि आरक्षित हुन सकेको छैन ।</text>
+  <text key="ender.messenger.storage_config_invalid">संदेश क्यूई सेन्फ़िगरेशन अयोग्य हो ।</text>
+  <text key="ender.messenger.storage_incompatible">यसका लागि संदेशको कवच चुनावी भंडारणको उपयोग गर्न सक्नुहुन्छ ।</text>
+</translations>

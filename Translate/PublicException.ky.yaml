@@ -1,0 +1,3 @@
+ender.messenger.claim_failed: "Билдирүүнү иштетүү үчүн калтыруу мүмкүн эмес болчу."
+ender.messenger.storage_config_invalid: "Билдирүү кезегинин конфигурациясы жараксыз."
+ender.messenger.storage_incompatible: "Билдирүү кезеги тандалган сактагычты колдоно албайт."

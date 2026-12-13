@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "Správa nemôže byť vyhradená na spracovanie.",
+  "ender.messenger.storage_config_invalid": "Nastavenie frontu správy je neplatné.",
+  "ender.messenger.storage_incompatible": "fronty správ nemôžu použiť vybrané úložisko."
+}

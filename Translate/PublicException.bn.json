@@ -1,0 +1,5 @@
+{
+  "ender.messenger.claim_failed": "বার্তা প্রক্রিয়াকরণের জন্য সংরক্ষিত নয় ।",
+  "ender.messenger.storage_config_invalid": "বার্তা তালিকা - নতুন বার্তা",
+  "ender.messenger.storage_incompatible": "নির্বাচিত সংগ্রহস্থলটি আরম্ভের জন্য ব্যবহার করা যাবে না ।"
+}
